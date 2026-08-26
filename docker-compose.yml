@@ -1,0 +1,10 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      XAI_API_KEY: ${XAI_API_KEY:-}
+    volumes:
+      - ./data:/app/data
+      - ./engine/models:/app/engine/models

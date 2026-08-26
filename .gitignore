@@ -1,0 +1,16 @@
+node_modules
+data
+.DS_Store
+dist
+.output
+.vercel
+.vinxi
+.nitro
+*.log
+screenshots
+.env
+artifacts
+.grok
+__pycache__
+*.pyc
+.node_modules.lock
